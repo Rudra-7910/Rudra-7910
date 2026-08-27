@@ -1,66 +1,90 @@
-<svg viewBox="0 0 640 720" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 700 948" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="winbg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0a1f16"/>
       <stop offset="100%" stop-color="#062b1e"/>
     </linearGradient>
     <clipPath id="artClip">
-      <rect id="artClipRect" x="0" y="0" width="640" height="0">
+      <rect id="artClipRect" x="0" y="0" width="700" height="0">
         <animate attributeName="height"
-          values="0;510"
+          values="0;728"
           dur="2.4s" begin="0.2s" fill="freeze"
           calcMode="spline" keySplines="0.25 0.1 0.25 1" keyTimes="0;1"/>
       </rect>
     </clipPath>
   </defs>
 
-  <rect width="640" height="720" rx="14" fill="url(#winbg)" stroke="#3ddc84" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect width="700" height="948" rx="14" fill="url(#winbg)" stroke="#3ddc84" stroke-opacity="0.35" stroke-width="1.5"/>
 
   <!-- title bar -->
-  <rect x="0" y="0" width="640" height="40" rx="14" fill="#08160f"/>
-  <rect x="0" y="26" width="640" height="14" fill="#08160f"/>
+  <rect x="0" y="0" width="700" height="40" rx="14" fill="#08160f"/>
+  <rect x="0" y="26" width="700" height="14" fill="#08160f"/>
   <circle cx="24" cy="20.0" r="6" fill="#ff5f57"/>
   <circle cx="46" cy="20.0" r="6" fill="#febc2e"/>
   <circle cx="68" cy="20.0" r="6" fill="#28c840"/>
-  <text x="320.0" y="25.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">rudra@github: ~/profile</text>
+  <text x="350" y="25.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">rudra@github: ~/profile</text>
 
   <!-- ascii art: reveals once (terminal print effect), then stays fixed -->
   <g clip-path="url(#artClip)">
-    <text x="30" y="78" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                  ;;:;;;;::;;                           </text>
-    <text x="30" y="92" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                    ;;:;:;+;;::;:;;                         </text>
-    <text x="30" y="106" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                    ;::x&amp;&amp;&amp;&amp;&amp;&amp;x:;::;                        </text>
-    <text x="30" y="120" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                   :::;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;:::;                        </text>
-    <text x="30" y="134" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                     :x$X+&amp;&amp;X+x&amp;X::                         </text>
-    <text x="30" y="148" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                     XX&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;X$$                         </text>
-    <text x="30" y="162" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                      $&amp;&amp;&amp;XX&amp;&amp;&amp;&amp;$&amp;                          </text>
-    <text x="30" y="176" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                      $X&amp;&amp;&amp;&amp;&amp;&amp;&amp;$x                           </text>
-    <text x="30" y="190" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                       X+X&amp;&amp;&amp;x+X$                           </text>
-    <text x="30" y="204" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                       +$XXxX$&amp;&amp;;;                          </text>
-    <text x="30" y="218" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                      +;X$$$&amp;&amp;&amp;&amp;;++x:                       </text>
-    <text x="30" y="232" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">                 ;x+;;+XX$$$$&amp;&amp;&amp;$+x;;;++;                   </text>
-    <text x="30" y="246" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">              +;x:x:;:;;x&amp;&amp;&amp;&amp;&amp;&amp;&amp;;+::;x;+;++                 </text>
-    <text x="30" y="260" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">            X++;X;x:X;X:$&amp;&amp;&amp;$;:+;X:+:X;x;x                 </text>
-    <text x="30" y="274" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">            ;;++x;+;x;$;$;+;&amp;;:;;+;$;+x;x;x;;               </text>
-    <text x="30" y="288" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">           +x:+:+:+;X;&amp;;$;X;::x;;+;X;+::x;+:x               </text>
-    <text x="30" y="302" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">           ++:+;;:;;X;&amp;;$;;;;:X;++;+;;;;+:+:X               </text>
-    <text x="30" y="316" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">           ;X;x:+:;;x;&amp;;&amp;;+X;:X;$;+++;::X:+;:               </text>
-    <text x="30" y="330" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">           +;;;+;x+:x;$;$;;&amp;;:&amp;:&amp;;X:;+:x;+:;;               </text>
-    <text x="30" y="344" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">          x+x;;+;x;;;:$:$::&amp;::+:+;+:;+:X;X;X;               </text>
-    <text x="30" y="358" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">          :;$;X;;x+;::X:X:;&amp;:X;:;;;+:+;X;$:X;               </text>
-    <text x="30" y="372" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">          ;;xx&amp;Xx;+$;;+:+:;;:$:X;x$&amp;X;;x:$;X;               </text>
-    <text x="30" y="386" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">          +&amp;&amp;&amp;&amp;&amp;&amp;&amp;$&amp;&amp;+;;++X&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;$&amp;&amp;&amp;&amp;&amp;$xx               </text>
-    <text x="30" y="400" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">          $&amp;&amp;$$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;$X&amp;&amp;&amp;&amp;&amp;&amp;&amp;$               </text>
-    <text x="30" y="414" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">          x;XX$$$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;$$$$X+X$&amp;&amp;&amp;&amp;&amp;&amp;x&amp;&amp;&amp;x               </text>
-    <text x="30" y="428" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">            X&amp;&amp;&amp;$$$XXXXX$$x;$&amp;&amp;&amp;&amp;$$$$$$$&amp;&amp;$;                </text>
-    <text x="30" y="442" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">            +x+;+++++;::::;++++++++xxXXXXXX                 </text>
-    <text x="30" y="456" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">               ::::::::+:;;X::::::::::::                    </text>
-    <text x="30" y="470" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">              :::+;X:X:X:x;;::::;;::::::                    </text>
-    <text x="30" y="484" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">             ;;;:::;;;;x;X;;:x;:;+;+;+::                    </text>
-    <text x="30" y="498" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">             :;+:x:x;+;::X;::$::;:+:++;;:                   </text>
-    <text x="30" y="512" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">             x+;+;x:+:+:;+$::$::;:+:+;;;;                   </text>
-    <text x="30" y="526" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">             ;:x:+:++:$:+:&amp;::$::;:x:+:;;;                   </text>
-    <text x="30" y="540" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">             ;:+:+:x:+:;X:$::+;:;:X:+:;;:                   </text>
-    <text x="30" y="554" font-family="Consolas, Menlo, monospace" font-size="12" fill="#3ddc84" xml:space="preserve">             ;;:X:x;;$:x::X:::;:+:x:x:+;:</text>
+    <text x="20" y="60" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                      ###*####%%%%%###                                             </text>
+    <text x="20" y="72" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                    %%%%@%%%%%%%%@@%%###                                            </text>
+    <text x="20" y="84" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                  %#%%%%@@@%%%%@@@@%%%%###                                          </text>
+    <text x="20" y="96" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                 %%%@@%%*=-:.::=+#%%@@%%%%                                          </text>
+    <text x="20" y="108" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                 %%@@@#+...     .-+#%@%@@%##                                        </text>
+    <text x="20" y="120" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                %%@@@%+-...    ...:=+%@@@%##                                        </text>
+    <text x="20" y="132" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                %@@@@*=:..      ....:*@@@%#                                         </text>
+    <text x="20" y="144" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                  %@%+=++**=..=*+==---*@@%                                          </text>
+    <text x="20" y="156" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                    #++*+*=-..::-+==:-+**                                           </text>
+    <text x="20" y="168" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                    ++-::..:..... ...-++++                                          </text>
+    <text x="20" y="180" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                    ==-...--..-=.....-=::                                           </text>
+    <text x="20" y="192" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                    ===--:-=+=:::------..                                           </text>
+    <text x="20" y="204" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                     -+=-=**=-.::.::-=*                                             </text>
+    <text x="20" y="216" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                      +++-.:==-...-=++                                              </text>
+    <text x="20" y="228" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                       +**+:...:-+**+=                                              </text>
+    <text x="20" y="240" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                       +++*###%#*++=-=%                                             </text>
+    <text x="20" y="252" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                      +#+=++++++==-::=%%                                            </text>
+    <text x="20" y="264" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                     +#%+--=+++=-:..:=%##@%                                         </text>
+    <text x="20" y="276" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                                  @#+%#%++=-===--::::+%%*##+:=%                                     </text>
+    <text x="20" y="288" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                             %*#+#%%#*+*+=======-::::=+#%+#%+@##***                                 </text>
+    <text x="20" y="300" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                         %#+*##+@@#@%@%=*-.:.........*+=#@+*%@%=%%#**#                              </text>
+    <text x="20" y="312" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                       ##%%+%@%=@%*@@#%#%:......... .*#*%@@#@@+#@%=%%**%                            </text>
+    <text x="20" y="324" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                     *#**%%=#@#+@+#%%+#@*@#:.......-*%@##%%-@%+#@*+%*%%*#@                          </text>
+    <text x="20" y="336" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                    #%+#%##=#%+#%=#%#=#@=#@@=....:=#@@%+#%%:%#*%@:%%%-#%##                          </text>
+    <text x="20" y="348" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                   %%+#%#=%+#@=%%+#%#-%%=+%%%%:.-%@+%%#+%%#:%##%=*#*%%=%#*%                         </text>
+    <text x="20" y="360" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                   #*#%#-%%%%@.%%=#%#-%%-+%*+%%=%@%-#%*=%%+-%**@-@%+*@#=%##                         </text>
+    <text x="20" y="372" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                  %%##@-%%**%@=%%=#%*:%%-+%#*%%@@@*+%%*-%%-*%##@@#@+*%%-@##@                        </text>
+    <text x="20" y="384" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                  %@##%-%%*#@@*%%=#%*:%%:*%%#%=+%@*+%%*-%%.%%%%@%%@**@%:@#*%                        </text>
+    <text x="20" y="396" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                  +##%@-%@*#@@*%%=#%*:%%:*%%##=%%@**%%=+%%.%%##@*@%*#@#+@#*#                        </text>
+    <text x="20" y="408" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                  #@**@%+@%#@@*@%=#%*:%%.#%%#++%%@**%%-*%#:@%*#@@@#+@@+%%#%%                        </text>
+    <text x="20" y="420" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                  %###%%=*%%=@##%=#%#:%%.#%%#-*%%@*#%%:%*-*@%*%@@%=%%*+@###+                        </text>
+    <text x="20" y="432" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                  ##%=#@#+%%:@@#@+%%#:%%:#%%%-#%%@=#@%:%%+%@*@*#%%=%%=%%%#*-                        </text>
+    <text x="20" y="444" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                  #*#+%%#+%%-@@%%#%@#-@%-#@@@-#%@%+#@++%%*@@*@*#%=%%*=%%+%#+                        </text>
+    <text x="20" y="456" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                 #*%**%%++%%:%%*%%%@#-@@=*@@%-%%@**@@:%%*#@%%%#%%.%%+*%%+%#+                        </text>
+    <text x="20" y="468" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                 %#%+*%%-*%%-%%#%%%@%=%@+=@@*-+@%+#@@=%%*#@*@##@%.%%=*%%+%#+                        </text>
+    <text x="20" y="480" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                 **%**%%-#%*+@%#@@@%%+*@*-@@*==@%=@@#+@##@%%@##@%:%%=#%%+%*+                        </text>
+    <text x="20" y="492" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                 %*%*+= .:==%@*+-=%*@**@#-@@+*@@%+@@=*#+=-::-+%%*-%%=#%%=%*+                        </text>
+    <text x="20" y="504" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                 @+.     .  .:*-::-*@%#@%-@@###+=:........::=*#+=:-*=%@%+%#                         </text>
+    <text x="20" y="516" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                 -:...   ..-==+++++++====--::..............:-=-:.. .   .=*+                         </text>
+    <text x="20" y="528" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                 ::..::==--:::::::........................:-==-:. ...  :::-=                        </text>
+    <text x="20" y="540" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                 -:=++==---:::..............::::::::-=+++=-==--=:::.  .::-+                         </text>
+    <text x="20" y="552" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                 **#++++===-----::::::::----==--==+**+=---::::::--=+=-:::=*                         </text>
+    <text x="20" y="564" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                  %*+=-------=--======++++=-==+**=---------====++++++++#+=                          </text>
+    <text x="20" y="576" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                   *++=----==++++++++=--=+*%%*==---:::------------::::=+#%                          </text>
+    <text x="20" y="588" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                    ++++******++*****#%@@@@%*****+**++++++++++++====++++                            </text>
+    <text x="20" y="600" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                     *#%%@@@@@@@@@@@@@@#@@@##*@@@%#######************+**                            </text>
+    <text x="20" y="612" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                         @@@@@@@@@@@#@@=%@%++-*@@**@@%@@@@@@@@@@@@@                                 </text>
+    <text x="20" y="624" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                        %@@@@%@#*@@+%@#=%@#==:+%@++@@+@@%@@@@@@@@@%                                 </text>
+    <text x="20" y="636" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                       @@@@@+@%**%%:%@+*%@=*=*%@@##@@-@%%@%#@@%@@@@                                 </text>
+    <text x="20" y="648" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                      #@%@%@#@@#%@**@%=#@%=%=*%@%**@@:@#*%@-%%#%@@@                                 </text>
+    <text x="20" y="660" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                      %@*%#@%*@#*@@=@%*%@%-@+*%@%+#@@-@%+#@%+@#%#@@                                 </text>
+    <text x="20" y="672" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                     @%+@##@=%@#*@#+@#*@@%=%*#@@%=#@@-@@##@%+@#%#%%@                                </text>
+    <text x="20" y="684" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                     #*#%#@#*@%+@**@@##@@+##*%@@%+%@@-@@**@@+@##@#%%                                </text>
+    <text x="20" y="696" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                     **##%**%+*%@+%@%**@@=#*:*@@#=%@@-@@**@%+%%*@%%%                                </text>
+    <text x="20" y="708" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                      %#@#*@@=@@%+%@%=%@%.@*+%@@#=%@@-@@#*@@*#@*@###%                               </text>
+    <text x="20" y="720" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                      %%@*%@#+@@+*@@=*@@-%@*+%@@%*#@@:@@#=%%*#@*%#%%#                               </text>
+    <text x="20" y="732" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                      #@%+@@=@@#+@@@-@@%=@@#+%@@%+*@@-@@@+%@##@*@#%@@                               </text>
+    <text x="20" y="744" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                      @@##%*+@%*+@%-%@@-#@@#+%@@@*+@@-%@@+%@#*@*@@#%%                               </text>
+    <text x="20" y="756" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                      %@@@@+%@%=@%#.@@#=%@@#+%@@@*+@@=#@@+%@#*@*%@@%         </text>
   </g>
 
   <!-- name + tagline block: fades/slides in once after ascii reveal finishes, then stays fixed -->
@@ -69,17 +93,17 @@
     <animateTransform attributeName="transform" type="translate"
       values="0,14;0,0" dur="0.6s" begin="2.6s" fill="freeze"/>
 
-    <text x="30" y="608" font-family="Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#eafff2">RUDRA GUPTA</text>
-    <text x="30" y="638" font-family="Consolas, Menlo, monospace" font-size="16" fill="#3ddc84">Full Stack Developer (MERN) — Backend Focused</text>
-    <text x="30" y="666" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; from Kasauli, Himachal Pradesh · IIIT Una, B.Tech CSE</text>
-    <text x="30" y="688" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; MERN · TypeScript · PostgreSQL · Socket.io · DSA in C++</text>
+    <text x="20" y="808" font-family="Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#eafff2">RUDRA GUPTA</text>
+    <text x="20" y="838" font-family="Consolas, Menlo, monospace" font-size="16" fill="#3ddc84">Full Stack Developer (MERN) — Backend Focused</text>
+    <text x="20" y="866" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; from Kasauli, Himachal Pradesh · IIIT Una, B.Tech CSE</text>
+    <text x="20" y="888" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; MERN · TypeScript · PostgreSQL · Socket.io · DSA in C++</text>
 
     <!-- blinking cursor keeps a subtle "alive" terminal feel -->
-    <rect x="402" y="676" width="9" height="15" fill="#3ddc84">
+    <rect x="392" y="876" width="9" height="15" fill="#3ddc84">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite" begin="3.2s"/>
     </rect>
   </g>
 
   <!-- accent bar -->
-  <rect x="0" y="0" width="6" height="720" rx="3" fill="#3ddc84"/>
+  <rect x="0" y="0" width="6" height="948" rx="3" fill="#3ddc84"/>
 </svg>
