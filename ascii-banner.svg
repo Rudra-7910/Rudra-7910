@@ -102,9 +102,6 @@
 
     <text x="670" y="442" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; from Kasauli, Himachal Pradesh</text>
     <text x="670" y="464" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; IIIT Una, B.Tech CSE</text>
-    <text x="670" y="486" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; MERN · TypeScript · PostgreSQL</text>
-    <text x="670" y="508" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; Socket.io · DSA in C++</text>
-
     <!-- blinking cursor -->
     <rect x="890" y="496" width="9" height="15" fill="#3ddc84">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite" begin="3.2s"/>
