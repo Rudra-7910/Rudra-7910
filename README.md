@@ -83,9 +83,6 @@
 *React · Node.js · Express · MongoDB · Axios*
 - Full URL-shortening service with APIs to generate and manage short links
 - Frontend and backend connected via Axios, deployed for public use
-
-> Replace the `#` links above with your actual GitHub repo URLs.
-
 ---
 
 ### 🎓 Education
@@ -102,16 +99,6 @@ Coursework: Data Structures & Algorithms (C++), DBMS (PostgreSQL/SQL), Operating
 - Maintains a daily **DSA practice log** (Striver's sheet) alongside a personal **DSA Pattern Bank** of 22 recognized patterns with templates and reference problems
 - Comfortable picking up new languages/libraries fast — recently added TypeScript and PostgreSQL to a MongoDB-first stack
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rudra-7910&show_icons=true&theme=graywhite&hide_border=true&title_color=0d4a30&icon_color=3ddc84&text_color=1a1a1a" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudra-7910&layout=compact&hide_border=true&title_color=0d4a30&text_color=1a1a1a" height="165"/>
-</p>
-
----
 
 ### 📫 Connect with Me
 
