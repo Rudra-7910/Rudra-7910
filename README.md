@@ -15,12 +15,12 @@
 
 ### 🌱 About Me
 
-- 🎓 2nd-year **B.Tech CSE** student at **IIIT Una**, CGPA **8.25**
-- 🏔️ Originally from **Kasauli, Himachal Pradesh**, currently based in Kaithal, Haryana
-- 🔧 Focused on **backend & full-stack engineering** — I build production-style systems (realtime features, authentication, CRUD-heavy backends) rather than tutorial clones
-- 💻 Strong **MERN + TypeScript** foundation, working knowledge of **PostgreSQL** alongside MongoDB
-- 📈 Consistent daily **DSA practice in C++** (Striver's sheet — currently in Graphs), with a personal **DSA Pattern Bank of 22 patterns**
-- ⚡ Quick to pick up new tools — recently added TypeScript and PostgreSQL to a MongoDB-first stack
+-  2nd-year **B.Tech CSE** student at **IIIT Una**, CGPA **8.25**
+-  Hailing from **Kasauli, Himachal Pradesh**
+-  Focused on **backend & full-stack engineering** — I build production-style systems (realtime features, authentication, CRUD-heavy backends) rather than tutorial clones
+-  Strong **MERN + TypeScript** foundation, working knowledge of **PostgreSQL** alongside MongoDB + Networking
+-  Consistent daily **DSA practice in C++** (Striver's sheet — currently in Graphs), with a personal **DSA Pattern Bank of 22 patterns**
+-  Quick to pick up new tools — recently added TypeScript and PostgreSQL to a MongoDB-first stack
 
 ---
 
@@ -108,7 +108,7 @@ Coursework: Data Structures & Algorithms (C++), DBMS (PostgreSQL/SQL), Operating
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=rudra-7910&show_icons=true&theme=graywhite&hide_border=true&title_color=0d4a30&icon_color=3ddc84&text_color=1a1a1a" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&title_color=0d4a30&text_color=1a1a1a" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudra-7910&layout=compact&hide_border=true&title_color=0d4a30&text_color=1a1a1a" height="165"/>
 </p>
 
 ---
@@ -120,7 +120,4 @@ Coursework: Data Structures & Algorithms (C++), DBMS (PostgreSQL/SQL), Operating
   <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="#"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
-
-> Replace the LinkedIn/GitHub `#` links with your actual profile URLs.
-
 <p align="center"><i>Thanks for stopping by! ⭐ this space is always evolving as I build more.</i></p>
