@@ -1,11 +1,11 @@
-<svg viewBox="0 0 700 948" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 1130 808" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="winbg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0a1f16"/>
       <stop offset="100%" stop-color="#062b1e"/>
     </linearGradient>
     <clipPath id="artClip">
-      <rect id="artClipRect" x="0" y="0" width="700" height="0">
+      <rect id="artClipRect" x="0" y="0" width="640" height="0">
         <animate attributeName="height"
           values="0;728"
           dur="2.4s" begin="0.2s" fill="freeze"
@@ -14,15 +14,18 @@
     </clipPath>
   </defs>
 
-  <rect width="700" height="948" rx="14" fill="url(#winbg)" stroke="#3ddc84" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect width="1130" height="808" rx="14" fill="url(#winbg)" stroke="#3ddc84" stroke-opacity="0.35" stroke-width="1.5"/>
 
   <!-- title bar -->
-  <rect x="0" y="0" width="700" height="40" rx="14" fill="#08160f"/>
-  <rect x="0" y="26" width="700" height="14" fill="#08160f"/>
+  <rect x="0" y="0" width="1130" height="40" rx="14" fill="#08160f"/>
+  <rect x="0" y="26" width="1130" height="14" fill="#08160f"/>
   <circle cx="24" cy="20.0" r="6" fill="#ff5f57"/>
   <circle cx="46" cy="20.0" r="6" fill="#febc2e"/>
   <circle cx="68" cy="20.0" r="6" fill="#28c840"/>
-  <text x="350" y="25.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">rudra@github: ~/profile</text>
+  <text x="565" y="25.0" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">rudra@github: ~/profile</text>
+
+  <!-- divider between art and text -->
+  <line x1="645" y1="50" x2="645" y2="788" stroke="#3ddc84" stroke-opacity="0.25" stroke-width="1"/>
 
   <!-- ascii art: reveals once (terminal print effect), then stays fixed -->
   <g clip-path="url(#artClip)">
@@ -87,23 +90,27 @@
     <text x="20" y="756" font-family="Consolas, Menlo, monospace" font-size="10" fill="#3ddc84" xml:space="preserve">                      %@@@@+%@%=@%#.@@#=%@@#+%@@@*+@@=#@@+%@#*@*%@@%         </text>
   </g>
 
-  <!-- name + tagline block: fades/slides in once after ascii reveal finishes, then stays fixed -->
+  <!-- name + tagline block, to the RIGHT of the art, vertically centered; fades in once art finishes -->
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" dur="0.01s" begin="2.6s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate"
-      values="0,14;0,0" dur="0.6s" begin="2.6s" fill="freeze"/>
+      values="14,0;0,0" dur="0.6s" begin="2.6s" fill="freeze"/>
 
-    <text x="20" y="808" font-family="Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#eafff2">RUDRA GUPTA</text>
-    <text x="20" y="838" font-family="Consolas, Menlo, monospace" font-size="16" fill="#3ddc84">Full Stack Developer (MERN) — Backend Focused</text>
-    <text x="20" y="866" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; from Kasauli, Himachal Pradesh · IIIT Una, B.Tech CSE</text>
-    <text x="20" y="888" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; MERN · TypeScript · PostgreSQL · Socket.io · DSA in C++</text>
+    <text x="670" y="356" font-family="Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#eafff2">RUDRA GUPTA</text>
+    <text x="670" y="388" font-family="Consolas, Menlo, monospace" font-size="15" fill="#3ddc84">Full Stack Developer (MERN)</text>
+    <text x="670" y="410" font-family="Consolas, Menlo, monospace" font-size="15" fill="#3ddc84">Backend Focused</text>
 
-    <!-- blinking cursor keeps a subtle "alive" terminal feel -->
-    <rect x="392" y="876" width="9" height="15" fill="#3ddc84">
+    <text x="670" y="442" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; from Kasauli, Himachal Pradesh</text>
+    <text x="670" y="464" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; IIIT Una, B.Tech CSE</text>
+    <text x="670" y="486" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; MERN · TypeScript · PostgreSQL</text>
+    <text x="670" y="508" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fdcb0">&gt; Socket.io · DSA in C++</text>
+
+    <!-- blinking cursor -->
+    <rect x="890" y="496" width="9" height="15" fill="#3ddc84">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite" begin="3.2s"/>
     </rect>
   </g>
 
   <!-- accent bar -->
-  <rect x="0" y="0" width="6" height="948" rx="3" fill="#3ddc84"/>
+  <rect x="0" y="0" width="6" height="808" rx="3" fill="#3ddc84"/>
 </svg>
