@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="mailto:grudraksh825@gmail.com"><img src="https://img.shields.io/badge/Email-grudraksh825%40gmail.com-2ecc71?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Location-Kaithal%2C%20Haryana%20(Originally%20Kasauli%2C%20HP)-0d4a30?style=flat-square"/>
+<img src="https://img.shields.io/badge/Location-Kasauli%2C%20Himachal%20Pradesh-0d4a30?style=flat-square"/>
   <img src="https://img.shields.io/badge/Phone-%2B91%2087087%2086319-14603f?style=flat-square"/>
 </p>
 
